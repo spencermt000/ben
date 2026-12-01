@@ -1,0 +1,18 @@
+# Evaluator-only: synthetic data generator, reference implementation, specs and output.
+# Never commit these.
+generator/
+reference/
+tests/
+pyproject.toml
+spec/
+out/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Evaluator guide and the stale brief export
+eval.md
+scenario.pdf

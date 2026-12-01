@@ -1,0 +1,17 @@
+disposition_code,description,is_rpc,is_success,is_suppression,category
+RPC_APPT_SET,"Reached member, appointment scheduled",Y,Y,N,RPC
+RPC_DECLINED,"Reached member, declined",Y,N,N,RPC
+RPC_CALLBACK,"Reached member, asked for a callback",Y,N,N,RPC
+RPC_ALREADY_DONE,Member says the service is already done,Y,N,N,RPC
+XFER_SCHED,"Reached member, warm-transferred to scheduling",Y,N,N,RPC
+APPT_SET,Scheduling team booked the appointment,Y,Y,N,SCHEDULING
+APPT_NOT_SET,Scheduling team could not book,Y,N,N,SCHEDULING
+DNC_REQUEST,Member asked not to be called,Y,N,Y,SUPPRESSION
+INBOUND_GENERAL,General inbound inquiry,Y,N,N,INBOUND
+WRONG_PARTY,Someone other than the member answered,N,N,N,NON_RPC
+WRONG_NUMBER,Number doesn't belong to the member,N,N,N,NON_RPC
+LVM,Agent left a voicemail,N,N,N,NON_RPC
+NO_CONTACT,Line silent or dropped,N,N,N,NON_RPC
+DECEASED,Member reported deceased,N,N,Y,SUPPRESSION
+RPC_INTERPRETER,"Member reached through the interpreter line, no appointment",Y,N,N,RPC
+CONSENT_REVOKED,Member revoked consent to be called,Y,N,Y,SUPPRESSION

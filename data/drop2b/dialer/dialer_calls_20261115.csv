@@ -1,0 +1,1 @@
+call_id,campaign_id,member_id,phone_dialed,dialer_result,amd_result,agent_id,call_start_utc,call_end_utc,talk_seconds,hold_seconds,wrap_seconds,caller_id_presented

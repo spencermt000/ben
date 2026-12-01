@@ -1,0 +1,6 @@
+campaign_id,campaign_name,gap_code,eligible_lobs,window_start,window_end,is_test
+AWV26,Annual Wellness Visit,AWV,MA,2026-08-01,2026-12-31,N
+BCS26,Breast Cancer Screening,BCS,MA|MCD|COM,2026-08-01,2026-12-31,N
+EED26,Eye Exam for Patients with Diabetes,EED,MA|MCD,2026-08-01,2026-12-31,N
+COL26,Colorectal Cancer Screening,COL,MA|COM,2026-08-01,2026-12-31,N
+TEST01,Dialer QA test campaign,,,2020-01-01,9999-12-31,Y
